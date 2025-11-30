@@ -1,3 +1,5 @@
+
+<img width="1902" height="1060" alt="milestone1" src="https://github.com/user-attachments/assets/7f37810f-377a-4fb3-9e2e-f761d737fb77" />
 Google Doc Devlog link: https://docs.google.com/document/d/17z6uquwB8ypR_hYOMOHmm3_m39oihaV7FsaY1yNoYjs/edit?tab=t.0 
 
 Our goal for this week was to focus on implementing the gameplay loop for our two main puzzle types. In our game, the player scrolls through recipes on a blog and clicks on words to ‘swap’ them. The new sentences formed by this swap change the meaning of the recipe, guiding players towards an ultimate recipe for a ritual. In order to implement this, we broke down our puzzles into mini-sections: pairs and triplets of swappable words. Loezee worked on the ‘swapping’ scripts while Sally worked on the raycasting and ‘projecting’ scripts, which would allow the players to interact with the computer screen and map this to a separate UI canvas. We also planned out all of our recipes  and wrote the first few. In order to properly integrate our work onto the repo, we created created:
